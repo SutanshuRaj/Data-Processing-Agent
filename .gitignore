@@ -1,0 +1,35 @@
+# Data directories
+rawdata/
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rust build artifacts
+bff/target/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Logs
+*.log
